@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAC 培训助手 - 快速学习工具</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 15px;
+        }
+        .download-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            padding: 32px;
+            text-align: center;
+            margin-bottom: 36px;
+            color: #fff;
+        }
+        .download-box p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        .btn-download {
+            display: inline-block;
+            background: #fff;
+            color: #667eea;
+            padding: 12px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+        .version-tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .card h2 {
+            font-size: 20px;
+            margin-bottom: 16px;
+            color: #1a1a2e;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: #667eea;
+            color: #fff;
+            border-radius: 50%;
+            font-size: 14px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+        .card ol, .card ul {
+            padding-left: 20px;
+        }
+        .card li {
+            margin-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px 14px;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background: #f8f9fb;
+            font-weight: 600;
+            font-size: 14px;
+            color: #555;
+        }
+        a { color: #667eea; }
+        code {
+            background: #f0f0f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .note {
+            background: #fff8e1;
+            border-left: 4px solid #ffb300;
+            padding: 14px 18px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 12px;
+            font-size: 14px;
+            color: #6d5700;
+        }
+        .faq-q {
+            font-weight: 600;
+            margin-top: 12px;
+        }
+        .faq-a {
+            color: #555;
+            margin-bottom: 4px;
+        }
+        footer {
+            text-align: center;
+            color: #aaa;
+            font-size: 13px;
+            margin-top: 40px;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AMAC 培训助手</h1>
+        <p class="subtitle">一个帮助你快速完成视频课程学习的浏览器脚本</p>
+
+        <div class="download-box">
+            <p>下载脚本文件，配合篡改猴使用</p>
+            <a class="btn-download" href="/amac_god_mode.user.js" download>下载脚本</a>
+            <div class="version-tag">v7.0</div>
+        </div>
+
+        <div class="card">
+            <h2><span class="step-num">1</span> 安装篡改猴 (Tampermonkey)</h2>
+            <p>篡改猴是一个浏览器扩展，用于运行用户脚本。请根据你的浏览器选择对应的安装链接：</p>
+            <table>
+                <tr><th>浏览器</th><th>安装地址</th></tr>
+                <tr><td>Chrome</td><td><a href="https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank">Chrome 应用商店</a></td></tr>
+                <tr><td>Edge</td><td><a href="https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd" target="_blank">Edge 附加组件</a></td></tr>
+                <tr><td>Firefox</td><td><a href="https://addons.mozilla.org/firefox/addon/tampermonkey/" target="_blank">Firefox 附加组件</a></td></tr>
+            </table>
+            <p>安装完成后，浏览器右上角会出现篡改猴图标。</p>
+        </div>
+
+        <div class="card">
+            <h2><span class="step-num">2</span> 导入脚本</h2>
+            <ol>
+                <li>点击上方 <strong>"下载脚本"</strong> 按钮，保存 <code>amac_god_mode.user.js</code> 文件</li>
+                <li>点击浏览器右上角的 <strong>篡改猴图标</strong></li>
+                <li>选择 <strong>"管理面板"</strong>（Dashboard）</li>
+                <li>点击 <strong>"+"</strong> 按钮新建脚本</li>
+                <li><strong>全选</strong>编辑器中的默认模板代码，<strong>删除</strong></li>
+                <li>打开下载的脚本文件，<strong>复制全部内容</strong></li>
+                <li><strong>粘贴</strong>到篡改猴编辑器中</li>
+                <li>按 <strong>Ctrl+S</strong>（Mac: Cmd+S）保存</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2><span class="step-num">3</span> 验证安装</h2>
+            <ol>
+                <li>回到篡改猴 <strong>"已安装脚本"</strong> 页面</li>
+                <li>确认脚本名称为 <strong>"AMAC培训助手"</strong>，版本 <strong>7.0</strong></li>
+                <li>确认左侧开关为 <strong>绿色</strong>（已启用）</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2><span class="step-num">4</span> 开始使用</h2>
+            <ol>
+                <li>打开 AMAC 培训网站，登录你的账号</li>
+                <li>进入课程学习页面</li>
+                <li>脚本自动运行，无需任何操作</li>
+                <li>视频播放完毕后会自动跳转到下一节</li>
+            </ol>
+            <div class="note">
+                <strong>提示：</strong>一次只在一个标签页中学习，不要同时打开多个课程页面。
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>常见问题</h2>
+            <p class="faq-q">Q: 脚本没有生效？</p>
+            <p class="faq-a">A: 确认篡改猴图标上有数字角标、脚本已启用（绿色开关），然后刷新页面。如仍无效，重启浏览器。</p>
+            <p class="faq-q">Q: 如何确认脚本正在运行？</p>
+            <p class="faq-a">A: 按 F12 打开开发者工具 > Console 标签，能看到 <code>[GOD]</code> 开头的日志即表示运行正常。</p>
+            <p class="faq-q">Q: 视频没有加速？</p>
+            <p class="faq-a">A: 等待几秒让视频加载完成，脚本每 2.5 秒自动重试。</p>
+        </div>
+
+        <footer>
+            AMAC 培训助手 &mdash; 仅供学习辅助使用
+        </footer>
+    </div>
+</body>
+</html>
